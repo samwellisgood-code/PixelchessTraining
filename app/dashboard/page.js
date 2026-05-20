@@ -376,7 +376,7 @@ const Dashboard = () => {
     { 
     icon: BookOpen, 
     label: 'Training', 
-    action: () => window.open('https://samwellisgood-code.github.io/Relaxingchess2', '_blank') 
+    action: () => window.open('https://samwellisgood-code.github.io/Chess_AI', '_blank') 
   },
   ];
 
