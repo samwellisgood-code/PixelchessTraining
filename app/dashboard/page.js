@@ -373,7 +373,11 @@ const Dashboard = () => {
     { icon: Shield, label: 'Blitz Match', action: () => handleJoinQueue('blitz') },
     { icon: Trophy, label: 'Bullet Match', action: () => handleJoinQueue('bullet') },
     { icon: Users, label: 'Guild Hall', href: '/guild' },
-    { icon: BookOpen, label: 'Training', href: 'https://samwellisgood-code.github.io/Chess_AI/' },
+    { 
+    icon: BookOpen, 
+    label: 'Training', 
+    action: () => window.open('https://samwellisgood-code.github.io/Relaxingchess2', '_blank') 
+  },
   ];
 
   const toggleNav = () => setIsNavOpen(!isNavOpen);
